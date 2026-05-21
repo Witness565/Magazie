@@ -1,0 +1,19 @@
+export const AuditActiuni = {
+    IMPRUMUT_CREAT:      'IMPRUMUT_CREAT',
+    PREDARE_EFECTUATA:   'PREDARE_EFECTUATA',
+    ARTICOL_CREAT:       'ARTICOL_CREAT',
+    ARTICOL_MODIFICAT:   'ARTICOL_MODIFICAT',
+    ARTICOL_STERS:       'ARTICOL_STERS',
+    UTILIZATOR_CREAT:    'UTILIZATOR_CREAT',
+    UTILIZATOR_MODIFICAT:'UTILIZATOR_MODIFICAT',
+    UTILIZATOR_STERS:    'UTILIZATOR_STERS',
+    PROFIL_MODIFICAT:    'PROFIL_MODIFICAT',
+};
+
+export const AuditEntitati = {
+    IMPRUMUT:   'Imprumut',
+    PREDARE:    'Predare',
+    ARTICOL:    'Articol',
+    UTILIZATOR: 'Utilizator',
+    PROFIL:     'Profil',
+};
